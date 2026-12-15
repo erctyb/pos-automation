@@ -226,3 +226,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 >>>>>>> a9d398369bba71bee815623e3bf5a371195f9071
+
+*.png
